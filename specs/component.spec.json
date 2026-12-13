@@ -9,9 +9,16 @@
     "root": "sdkwork-games",
     "domain": "game",
     "capability": "workspace",
-    "languages": ["typescript", "rust"],
+    "languages": [
+      "typescript",
+      "rust"
+    ],
     "generated": false,
-    "manifests": ["package.json", "Cargo.toml", "agent.app.config.json"]
+    "manifests": [
+      "package.json",
+      "Cargo.toml",
+      "agent.app.config.json"
+    ]
   },
   "canonicalSpecs": [
     {
@@ -43,16 +50,26 @@
       "file": "TEST_SPEC.md",
       "path": "../sdkwork-specs/TEST_SPEC.md",
       "purpose": "Verification expectations."
+    },
+    {
+      "file": "CERTIFICATE_SPEC.md",
+      "path": "../sdkwork-specs/CERTIFICATE_SPEC.md",
+      "purpose": "Certificate inventory, wildcard coverage key, issuance, renewal, and TLS serving rules."
     }
   ],
   "contracts": {
-    "publicExports": ["."],
+    "publicExports": [
+      "."
+    ],
     "runtimeEntrypoints": [
       "package.json#scripts.dev",
       "package.json#scripts.verify"
     ],
     "routeManifest": "sdks/_route-manifests/app-api/sdkwork-routes-gameengine-catalog-app-api.route-manifest.json",
-    "sdkClients": ["sdkwork-gameengine-app-sdk", "sdkwork-gameengine-backend-sdk"],
+    "sdkClients": [
+      "sdkwork-gameengine-app-sdk",
+      "sdkwork-gameengine-backend-sdk"
+    ],
     "events": [],
     "configKeys": [
       "SDKWORK_GAMES_APP_ROOT",
@@ -69,7 +86,9 @@
     ]
   },
   "verification": {
-    "commands": ["pnpm verify"]
+    "commands": [
+      "pnpm verify"
+    ]
   },
   "exceptions": [
     {
