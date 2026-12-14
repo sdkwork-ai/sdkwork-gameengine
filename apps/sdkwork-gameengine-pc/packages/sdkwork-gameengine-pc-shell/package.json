@@ -17,8 +17,6 @@
   },
   "dependencies": {
     "motion": "^12.23.24",
-    "react": "^19.0.0",
-    "react-dom": "^19.0.0",
     "sdkwork-gameengine-pc-commons": "workspace:*",
     "sdkwork-gameengine-pc-dashboard": "workspace:*"
   },
@@ -32,5 +30,9 @@
     "role": "shell",
     "domain": "game",
     "capability": "catalog"
+  },
+  "peerDependencies": {
+    "react": "^19.3.0",
+    "react-dom": "^19.3.0"
   }
 }
