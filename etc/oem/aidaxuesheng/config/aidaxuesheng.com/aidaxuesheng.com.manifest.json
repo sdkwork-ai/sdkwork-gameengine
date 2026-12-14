@@ -1,0 +1,92 @@
+{
+  "schemaVersion": 1,
+  "kind": "sdkwork.oem.surface-config-set",
+  "oem": {
+    "key": "aidaxuesheng",
+    "domain": "aidaxuesheng.com",
+    "bindingSha256": "0606deb37dc09926bcc6a1a81b5134ef56363617acfabf4c79a675ad193cd2a7",
+    "bindingPath": "etc/oem/aidaxuesheng/oem.json"
+  },
+  "files": [
+    {
+      "file": "aidaxuesheng.com.sdkwork-gameengine-pc.cloud.demo.env",
+      "format": "vite",
+      "profileId": "cloud.demo",
+      "runtimeTarget": "browser",
+      "sha256": "e105230318e32f3872d1dfbc36a3997772e052ec5ec0829ddc6c34f3d26a107c",
+      "surfaceId": "sdkwork-gameengine-pc"
+    },
+    {
+      "file": "aidaxuesheng.com.sdkwork-gameengine-pc.cloud.development.env",
+      "format": "vite",
+      "profileId": "cloud.development",
+      "runtimeTarget": "browser",
+      "sha256": "ef7a2e4f10a128606cc3e4ae487f68e6df59c2a8e08ca2fa220e5fa6fdb3c087",
+      "surfaceId": "sdkwork-gameengine-pc"
+    },
+    {
+      "file": "aidaxuesheng.com.sdkwork-gameengine-pc.cloud.production.env",
+      "format": "vite",
+      "profileId": "cloud.production",
+      "runtimeTarget": "browser",
+      "sha256": "53063fc8ed3417030be05ba6f3d040a2481d0ddf9e23f271c2ce8e1eb2808ce4",
+      "surfaceId": "sdkwork-gameengine-pc"
+    },
+    {
+      "file": "aidaxuesheng.com.sdkwork-gameengine-pc.cloud.staging.env",
+      "format": "vite",
+      "profileId": "cloud.staging",
+      "runtimeTarget": "browser",
+      "sha256": "c64255d0e8263a537a1666587ee936135cc2a277ef0cd7b3f8137dcb620585a6",
+      "surfaceId": "sdkwork-gameengine-pc"
+    },
+    {
+      "file": "aidaxuesheng.com.sdkwork-gameengine-pc.cloud.test.env",
+      "format": "vite",
+      "profileId": "cloud.test",
+      "runtimeTarget": "browser",
+      "sha256": "2e4117b71a5d6b29ddda3815900ee1f210a3d5b9773d38d1d7d74560e7864cfe",
+      "surfaceId": "sdkwork-gameengine-pc"
+    },
+    {
+      "file": "aidaxuesheng.com.sdkwork-gameengine-pc.standalone.demo.env",
+      "format": "vite",
+      "profileId": "standalone.demo",
+      "runtimeTarget": "browser",
+      "sha256": "e3f045fc70651393974c85c14706cc155cb5d6ead2a00c1247dc0aca71c71d4b",
+      "surfaceId": "sdkwork-gameengine-pc"
+    },
+    {
+      "file": "aidaxuesheng.com.sdkwork-gameengine-pc.standalone.development.env",
+      "format": "vite",
+      "profileId": "standalone.development",
+      "runtimeTarget": "browser",
+      "sha256": "9a253d2554f2bfa5a8207d62f54c8c5decbc78e64762fb26cd5f7b57433b5d99",
+      "surfaceId": "sdkwork-gameengine-pc"
+    },
+    {
+      "file": "aidaxuesheng.com.sdkwork-gameengine-pc.standalone.production.env",
+      "format": "vite",
+      "profileId": "standalone.production",
+      "runtimeTarget": "browser",
+      "sha256": "04d5f602665ca1119c33ae8db85c17fcb0122cb556d3b60723dd85cc05dc3e09",
+      "surfaceId": "sdkwork-gameengine-pc"
+    },
+    {
+      "file": "aidaxuesheng.com.sdkwork-gameengine-pc.standalone.staging.env",
+      "format": "vite",
+      "profileId": "standalone.staging",
+      "runtimeTarget": "browser",
+      "sha256": "9c85a956953595233db9d20206dcfd19bc2eeaf3dad0fc984c1685a39decafbd",
+      "surfaceId": "sdkwork-gameengine-pc"
+    },
+    {
+      "file": "aidaxuesheng.com.sdkwork-gameengine-pc.standalone.test.env",
+      "format": "vite",
+      "profileId": "standalone.test",
+      "runtimeTarget": "browser",
+      "sha256": "0fc6f98bad02c7a1df62835928aefd59b2d22beeb96f2cac0590dca143568347",
+      "surfaceId": "sdkwork-gameengine-pc"
+    }
+  ]
+}

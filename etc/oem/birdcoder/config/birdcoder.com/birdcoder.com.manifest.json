@@ -1,0 +1,92 @@
+{
+  "schemaVersion": 1,
+  "kind": "sdkwork.oem.surface-config-set",
+  "oem": {
+    "key": "birdcoder",
+    "domain": "birdcoder.com",
+    "bindingSha256": "7220867d8b0d1e12d45574d05089daa94e35f4cac6c0041e12e33b7a5134c8dd",
+    "bindingPath": "etc/oem/birdcoder/oem.json"
+  },
+  "files": [
+    {
+      "file": "birdcoder.com.sdkwork-gameengine-pc.cloud.demo.env",
+      "format": "vite",
+      "profileId": "cloud.demo",
+      "runtimeTarget": "browser",
+      "sha256": "da9fe97d33d34743d2c0534771d2cef483a58fa86ac3c9371a3b72973b276189",
+      "surfaceId": "sdkwork-gameengine-pc"
+    },
+    {
+      "file": "birdcoder.com.sdkwork-gameengine-pc.cloud.development.env",
+      "format": "vite",
+      "profileId": "cloud.development",
+      "runtimeTarget": "browser",
+      "sha256": "627a5197de41d9ebaebcac805a703febccb2d0049dea1f58f0fc01f13d990d6a",
+      "surfaceId": "sdkwork-gameengine-pc"
+    },
+    {
+      "file": "birdcoder.com.sdkwork-gameengine-pc.cloud.production.env",
+      "format": "vite",
+      "profileId": "cloud.production",
+      "runtimeTarget": "browser",
+      "sha256": "5afbf1c3511527891461f6e01125b425d41470494819def12f6d9e1d95625287",
+      "surfaceId": "sdkwork-gameengine-pc"
+    },
+    {
+      "file": "birdcoder.com.sdkwork-gameengine-pc.cloud.staging.env",
+      "format": "vite",
+      "profileId": "cloud.staging",
+      "runtimeTarget": "browser",
+      "sha256": "8cc219e8093710641947e239fe76d842899e101a5df6f8191c0e1f509b6a9fe5",
+      "surfaceId": "sdkwork-gameengine-pc"
+    },
+    {
+      "file": "birdcoder.com.sdkwork-gameengine-pc.cloud.test.env",
+      "format": "vite",
+      "profileId": "cloud.test",
+      "runtimeTarget": "browser",
+      "sha256": "ebc5fc84833be03d465596005ed245c4c5f09a6fc9f775ba00f0604168068dcb",
+      "surfaceId": "sdkwork-gameengine-pc"
+    },
+    {
+      "file": "birdcoder.com.sdkwork-gameengine-pc.standalone.demo.env",
+      "format": "vite",
+      "profileId": "standalone.demo",
+      "runtimeTarget": "browser",
+      "sha256": "3c6295d5c108859c5879e4792d14309dfb2775a512b6d0ad61eca50c38586d24",
+      "surfaceId": "sdkwork-gameengine-pc"
+    },
+    {
+      "file": "birdcoder.com.sdkwork-gameengine-pc.standalone.development.env",
+      "format": "vite",
+      "profileId": "standalone.development",
+      "runtimeTarget": "browser",
+      "sha256": "453d0a6a39ff43ce2fbf4e9835c5fe5180d11a53e7711db4e9eb01cc0b223f6f",
+      "surfaceId": "sdkwork-gameengine-pc"
+    },
+    {
+      "file": "birdcoder.com.sdkwork-gameengine-pc.standalone.production.env",
+      "format": "vite",
+      "profileId": "standalone.production",
+      "runtimeTarget": "browser",
+      "sha256": "1aa6788863e783e56c14b60b1c2dd8a80c9366c2b67d70ba7528a5840ce107c9",
+      "surfaceId": "sdkwork-gameengine-pc"
+    },
+    {
+      "file": "birdcoder.com.sdkwork-gameengine-pc.standalone.staging.env",
+      "format": "vite",
+      "profileId": "standalone.staging",
+      "runtimeTarget": "browser",
+      "sha256": "65245c7e6095fa17ea7100108337a7b0119eaaa10252fbbcf42a3a181a6fa645",
+      "surfaceId": "sdkwork-gameengine-pc"
+    },
+    {
+      "file": "birdcoder.com.sdkwork-gameengine-pc.standalone.test.env",
+      "format": "vite",
+      "profileId": "standalone.test",
+      "runtimeTarget": "browser",
+      "sha256": "81edcbbf9180fb3afd182f41184130460dc8cf7b070b9e6b5664e71d1291e75c",
+      "surfaceId": "sdkwork-gameengine-pc"
+    }
+  ]
+}
