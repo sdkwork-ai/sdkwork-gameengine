@@ -1,0 +1,137 @@
+{
+  "schemaVersion": 1,
+  "kind": "sdkwork.sdk.capabilities",
+  "templateVersion": "1",
+  "sourceFingerprint": "sha256:3e5322401faa5b50c3370c2b71b0c3b97313839cb4b95be3a00555d89ea3bb2e",
+  "generatedBy": "sdkwork-specs/tools/sync-sdk-docs.mjs",
+  "sdkFamily": "sdkwork-gameengine-backend-sdk",
+  "sdkName": "sdkwork-gameengine-backend-sdk",
+  "title": "SDKWork Game Engine Backend API SDK",
+  "sdkOwner": "sdkwork-gameengine",
+  "apiAuthority": "sdkwork-gameengine-backend-api",
+  "apiPrefix": "/backend/v3/api",
+  "surface": "backend-api",
+  "protocol": "http-openapi",
+  "authModes": [
+    "dual-token"
+  ],
+  "primaryClient": "SdkworkGameengineBackendClient",
+  "packageName": "@sdkwork/gameengine-backend-sdk",
+  "languages": [
+    {
+      "language": "typescript",
+      "packageName": "@sdkwork/gameengine-backend-sdk",
+      "transportPackageName": "sdkwork-gameengine-backend-sdk-generated-typescript",
+      "workspace": "sdkwork-gameengine-backend-sdk-typescript",
+      "generatedOutput": "sdkwork-gameengine-backend-sdk-typescript/generated/server-openapi",
+      "generatedReadme": "sdkwork-gameengine-backend-sdk-typescript/generated/server-openapi/README.md",
+      "install": "npm install @sdkwork/gameengine-backend-sdk",
+      "status": "materialized",
+      "version": "0.1.0"
+    }
+  ],
+  "resources": [
+    {
+      "name": "games.backend.games.catalog",
+      "tag": "games",
+      "operations": [
+        {
+          "operationId": "backend.games.catalog.list",
+          "callPath": "games.backend.games.catalog.list",
+          "action": "list",
+          "httpMethod": "GET",
+          "path": "/backend/v3/api/games",
+          "auth": "dual-token",
+          "summary": ""
+        }
+      ]
+    },
+    {
+      "name": "rooms.backend.games.rooms",
+      "tag": "rooms",
+      "operations": [
+        {
+          "operationId": "backend.games.rooms.list",
+          "callPath": "rooms.backend.games.rooms.list",
+          "action": "list",
+          "httpMethod": "GET",
+          "path": "/backend/v3/api/games/rooms",
+          "auth": "dual-token",
+          "summary": ""
+        },
+        {
+          "operationId": "backend.games.rooms.retrieve",
+          "callPath": "rooms.backend.games.rooms.retrieve",
+          "action": "retrieve",
+          "httpMethod": "GET",
+          "path": "/backend/v3/api/games/rooms/{roomId}",
+          "auth": "dual-token",
+          "summary": ""
+        },
+        {
+          "operationId": "backend.games.rooms.forceClose",
+          "callPath": "rooms.backend.games.rooms.forceClose",
+          "action": "forceClose",
+          "httpMethod": "POST",
+          "path": "/backend/v3/api/games/rooms/{roomId}/force_close",
+          "auth": "dual-token",
+          "summary": ""
+        }
+      ]
+    },
+    {
+      "name": "rooms.backend.games.rooms.seats",
+      "tag": "rooms",
+      "operations": [
+        {
+          "operationId": "backend.games.rooms.seats.list",
+          "callPath": "rooms.backend.games.rooms.seats.list",
+          "action": "list",
+          "httpMethod": "GET",
+          "path": "/backend/v3/api/games/rooms/{roomId}/seats",
+          "auth": "dual-token",
+          "summary": ""
+        }
+      ]
+    }
+  ],
+  "dependencies": [
+    {
+      "workspace": "sdkwork-iam-backend-sdk",
+      "role": "appbase-identity-and-session-capability",
+      "required": true,
+      "apiAuthority": "sdkwork-iam-backend-api",
+      "apiPrefix": "/backend/v3/api",
+      "packageByLanguage": {
+        "typescript": "@sdkwork/iam-backend-sdk"
+      }
+    }
+  ],
+  "docs": {
+    "readme": "README.md",
+    "agents": "AGENTS.md",
+    "capabilities": "sdk-capabilities.json",
+    "skill": "skills/gameengine-backend-sdk-integration/SKILL.md",
+    "repoIndex": "sdks/README.md",
+    "generatedReadmes": [
+      "sdkwork-gameengine-backend-sdk-typescript/generated/server-openapi/README.md"
+    ]
+  },
+  "regenerate": {
+    "generate": null,
+    "syncDocs": "node ../sdkwork-specs/tools/sync-sdk-docs.mjs --repo .",
+    "checkDocs": "node ../sdkwork-specs/tools/check-sdk-docs-standard.mjs --repo .",
+    "verify": []
+  },
+  "constraints": [
+    "no-raw-http-for-missing-methods",
+    "no-generated-output-edits",
+    "no-local-dto-forks",
+    "no-manual-auth-headers",
+    "no-tenant-selector-parameters",
+    "no-client-generated-trace-id",
+    "no-dependency-api-regeneration",
+    "no-backend-sdk-outside-backend-admin",
+    "no-hardcoded-credentials"
+  ]
+}

@@ -1,0 +1,251 @@
+{
+  "schemaVersion": 1,
+  "kind": "sdkwork.sdk.capabilities",
+  "templateVersion": "1",
+  "sourceFingerprint": "sha256:e56470cbe624280a651056f11e4e89f0585013c1e79b7bb47f40790d7d10be39",
+  "generatedBy": "sdkwork-specs/tools/sync-sdk-docs.mjs",
+  "sdkFamily": "sdkwork-gameengine-app-sdk",
+  "sdkName": "sdkwork-gameengine-app-sdk",
+  "title": "SDKWork Game Engine App API SDK",
+  "sdkOwner": "sdkwork-gameengine",
+  "apiAuthority": "sdkwork-gameengine-app-api",
+  "apiPrefix": "/app/v3/api",
+  "surface": "app-api",
+  "protocol": "http-openapi",
+  "authModes": [
+    "dual-token"
+  ],
+  "primaryClient": "SdkworkGameengineAppClient",
+  "packageName": "@sdkwork/gameengine-app-sdk",
+  "languages": [
+    {
+      "language": "typescript",
+      "packageName": "@sdkwork/gameengine-app-sdk",
+      "transportPackageName": "sdkwork-gameengine-app-sdk-generated-typescript",
+      "workspace": "sdkwork-gameengine-app-sdk-typescript",
+      "generatedOutput": "sdkwork-gameengine-app-sdk-typescript/generated/server-openapi",
+      "generatedReadme": "sdkwork-gameengine-app-sdk-typescript/generated/server-openapi/README.md",
+      "install": "npm install @sdkwork/gameengine-app-sdk",
+      "status": "materialized",
+      "version": "0.1.0"
+    }
+  ],
+  "resources": [
+    {
+      "name": "games.catalog",
+      "tag": "games",
+      "operations": [
+        {
+          "operationId": "catalog.list",
+          "callPath": "games.catalog.list",
+          "action": "list",
+          "httpMethod": "GET",
+          "path": "/app/v3/api/games",
+          "auth": "dual-token",
+          "summary": ""
+        },
+        {
+          "operationId": "catalog.retrieve",
+          "callPath": "games.catalog.retrieve",
+          "action": "retrieve",
+          "httpMethod": "GET",
+          "path": "/app/v3/api/games/{gameId}",
+          "auth": "dual-token",
+          "summary": ""
+        }
+      ]
+    },
+    {
+      "name": "health.games.health",
+      "tag": "health",
+      "operations": [
+        {
+          "operationId": "games.health.retrieve",
+          "callPath": "health.games.health.retrieve",
+          "action": "retrieve",
+          "httpMethod": "GET",
+          "path": "/app/v3/api/games/health",
+          "auth": "dual-token",
+          "summary": ""
+        }
+      ]
+    },
+    {
+      "name": "health.games.ready",
+      "tag": "health",
+      "operations": [
+        {
+          "operationId": "games.ready.retrieve",
+          "callPath": "health.games.ready.retrieve",
+          "action": "retrieve",
+          "httpMethod": "GET",
+          "path": "/app/v3/api/games/ready",
+          "auth": "dual-token",
+          "summary": ""
+        }
+      ]
+    },
+    {
+      "name": "leaderboard.games.leaderboard",
+      "tag": "leaderboard",
+      "operations": [
+        {
+          "operationId": "games.leaderboard.list",
+          "callPath": "leaderboard.games.leaderboard.list",
+          "action": "list",
+          "httpMethod": "GET",
+          "path": "/app/v3/api/games/leaderboard",
+          "auth": "dual-token",
+          "summary": ""
+        }
+      ]
+    },
+    {
+      "name": "leaderboard.games.leaderboard.me",
+      "tag": "leaderboard",
+      "operations": [
+        {
+          "operationId": "games.leaderboard.me.retrieve",
+          "callPath": "leaderboard.games.leaderboard.me.retrieve",
+          "action": "retrieve",
+          "httpMethod": "GET",
+          "path": "/app/v3/api/games/leaderboard/me",
+          "auth": "dual-token",
+          "summary": ""
+        }
+      ]
+    },
+    {
+      "name": "rooms.games.rooms",
+      "tag": "rooms",
+      "operations": [
+        {
+          "operationId": "games.rooms.list",
+          "callPath": "rooms.games.rooms.list",
+          "action": "list",
+          "httpMethod": "GET",
+          "path": "/app/v3/api/games/rooms",
+          "auth": "dual-token",
+          "summary": ""
+        },
+        {
+          "operationId": "games.rooms.create",
+          "callPath": "rooms.games.rooms.create",
+          "action": "create",
+          "httpMethod": "POST",
+          "path": "/app/v3/api/games/rooms",
+          "auth": "dual-token",
+          "summary": ""
+        },
+        {
+          "operationId": "games.rooms.retrieve",
+          "callPath": "rooms.games.rooms.retrieve",
+          "action": "retrieve",
+          "httpMethod": "GET",
+          "path": "/app/v3/api/games/rooms/{roomId}",
+          "auth": "dual-token",
+          "summary": ""
+        },
+        {
+          "operationId": "games.rooms.join",
+          "callPath": "rooms.games.rooms.join",
+          "action": "join",
+          "httpMethod": "POST",
+          "path": "/app/v3/api/games/rooms/{roomId}/join",
+          "auth": "dual-token",
+          "summary": ""
+        },
+        {
+          "operationId": "games.rooms.leave",
+          "callPath": "rooms.games.rooms.leave",
+          "action": "leave",
+          "httpMethod": "POST",
+          "path": "/app/v3/api/games/rooms/{roomId}/leave",
+          "auth": "dual-token",
+          "summary": ""
+        },
+        {
+          "operationId": "games.rooms.ready",
+          "callPath": "rooms.games.rooms.ready",
+          "action": "ready",
+          "httpMethod": "POST",
+          "path": "/app/v3/api/games/rooms/{roomId}/ready",
+          "auth": "dual-token",
+          "summary": ""
+        },
+        {
+          "operationId": "games.rooms.start",
+          "callPath": "rooms.games.rooms.start",
+          "action": "start",
+          "httpMethod": "POST",
+          "path": "/app/v3/api/games/rooms/{roomId}/start",
+          "auth": "dual-token",
+          "summary": ""
+        },
+        {
+          "operationId": "games.rooms.close",
+          "callPath": "rooms.games.rooms.close",
+          "action": "close",
+          "httpMethod": "POST",
+          "path": "/app/v3/api/games/rooms/{roomId}/close",
+          "auth": "dual-token",
+          "summary": ""
+        }
+      ]
+    },
+    {
+      "name": "rooms.games.rooms.seats",
+      "tag": "rooms",
+      "operations": [
+        {
+          "operationId": "games.rooms.seats.list",
+          "callPath": "rooms.games.rooms.seats.list",
+          "action": "list",
+          "httpMethod": "GET",
+          "path": "/app/v3/api/games/rooms/{roomId}/seats",
+          "auth": "dual-token",
+          "summary": ""
+        }
+      ]
+    }
+  ],
+  "dependencies": [
+    {
+      "workspace": "sdkwork-iam-app-sdk",
+      "role": "appbase-identity-and-session-capability",
+      "required": true,
+      "apiAuthority": "sdkwork-iam-app-api",
+      "apiPrefix": "/app/v3/api",
+      "packageByLanguage": {
+        "typescript": "@sdkwork/iam-app-sdk"
+      }
+    }
+  ],
+  "docs": {
+    "readme": "README.md",
+    "agents": "AGENTS.md",
+    "capabilities": "sdk-capabilities.json",
+    "skill": "skills/gameengine-app-sdk-integration/SKILL.md",
+    "repoIndex": "sdks/README.md",
+    "generatedReadmes": [
+      "sdkwork-gameengine-app-sdk-typescript/generated/server-openapi/README.md"
+    ]
+  },
+  "regenerate": {
+    "generate": null,
+    "syncDocs": "node ../sdkwork-specs/tools/sync-sdk-docs.mjs --repo .",
+    "checkDocs": "node ../sdkwork-specs/tools/check-sdk-docs-standard.mjs --repo .",
+    "verify": []
+  },
+  "constraints": [
+    "no-raw-http-for-missing-methods",
+    "no-generated-output-edits",
+    "no-local-dto-forks",
+    "no-manual-auth-headers",
+    "no-tenant-selector-parameters",
+    "no-client-generated-trace-id",
+    "no-dependency-api-regeneration",
+    "no-backend-sdk-outside-backend-admin",
+    "no-hardcoded-credentials"
+  ]
+}
